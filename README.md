@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👩‍💻 Hi, I'm Beatriz!
 
-<!--
-**canallibeatriz/canallibeatriz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Front-End Developer passionate about technology, creativity, and building digital experiences.
 
-Here are some ideas to get you started:
+🚀 Currently learning and developing projects using HTML5 and CSS3.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Expanding my knowledge in JavaScript and React.
+
+💡 Always looking to learn new technologies, improve my skills, and turn ideas into reality through code.
+
+ 🛠️ Technologies & Tools
+- HTML5
+- CSS3
+- JavaScript (Learning)
+- React (Learning)
+- Git & GitHub
+
+
+
